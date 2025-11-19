@@ -1,0 +1,155 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'Hanken';
+    src: url('assets/fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+}
+
+:root {
+    --background: hsl(221, 100%, 96%);
+    --light-red: hsl(0, 100%, 67%);
+    --orangey-yellow: hsl(39, 100%, 56%);
+    --green-teal: hsl(166, 100%, 37%);
+    --cobalt-blue: hsl(234, 85%, 45%);
+    /* Font */
+    --text-font: 'Hanken', 'no-serif';
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: var(--background);
+    font-family: var(--text-font);
+}
+
+main {
+    display: flex;
+    flex-flow: column wrap;
+    background-color: white;
+}
+
+section {
+    width: 375px;
+    padding: 20px;
+    width: 100%;
+}
+
+section#result {
+    display: flex;
+    background-image: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    border-radius: 0px 0px 30px 30px; 
+
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+section#result p {
+    padding: 15px;
+    font-weight: 500px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.692);
+}
+
+aside {
+    background-image: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    padding: 20px 35px;
+    border-radius: 1000px;
+
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+}
+
+aside h1 {
+    font-size: 3.8em;
+    font-weight: 900px;
+}
+
+aside p {
+    margin-top: -20px;
+    font-weight: 400px;
+    color: rgba(255, 255, 255, 0.486);
+}
+
+section#summary h2 {
+    font-size: 20px;
+    font-weight: 600px;
+    padding: 15px 0px;
+    color: rgba(0, 0, 0, 0.596);
+}
+
+div {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 7px;
+    background-color: lightgray;
+}
+
+div p {
+    color: rgba(0, 0, 0, 0.651);
+    font-weight: 600px;
+}
+
+div#reaction {
+    background-color: hsla(0, 100%, 67%, 0.068);
+}
+
+div#reaction h3 {
+    color: var(--light-red);
+}
+
+div#memory {
+    background-color: hsla(39, 100%, 56%, 0.062);
+}
+
+div#memory h3 {
+    color: var(--orangey-yellow);
+}
+
+div#verbal {
+    background-color:  hsla(166, 100%, 37%, 0.048);
+}
+
+div#verbal h3 {
+    color: var(--green-teal);
+}
+
+div#visual {
+    background-color: hsla(234, 85%, 45%, 0.055);
+}
+
+div#visual h3 {
+    color: var(--cobalt-blue);
+}
+
+button {
+    width: 90%;
+    margin: 15px;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: hsla(224, 30%, 27%, 0.877);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    transition-duration: 1s;
+}
+
+button:hover {
+    background-image: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
